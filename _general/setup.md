@@ -57,6 +57,7 @@ Setting up the file used for speedrunning without the introductory cutscenes.
 **Via Nintendont/Gecko Codes**  
 [Homebrew](https://wii.hacks.guide/) your wii and install [Nintendont](https://zint.ch/NintendontPackager/).  
 Check out our [in-depth guide](https://gct.zint.ch/guide.html) on installing practice codes.  
+[Hacked File + Practice Codes Video Tutorial](https://youtu.be/QvWfWVrFIuk), [5000 Byte Limitation Bypass Video Tutorial](https://youtu.be/QVr1EJ7_ZgQ)
 
 ‼️ MAKE SURE NATIVE CONTROLS ARE ON IN NINTENDONT SETTINGS ‼️
 
