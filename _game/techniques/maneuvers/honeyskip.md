@@ -23,6 +23,8 @@ Generally:
 **Bounding Boxes**  
 <img src="/assets/techniques/maneuvers/honeyskip/hs1.png" width="600">
 
+<img src="/assets/techniques/maneuvers/honeyskip/honeyskipingame.png" width="600">
+
 **Visual Cues**  
 <img src="/assets/techniques/maneuvers/honeyskip/hs2.png" width="600">  
 * **Down Arrow**: The Brick next to the dark wall decoration should be atleast ~half way in view  
