@@ -24,7 +24,7 @@ Generally:
 <img src="/assets/techniques/maneuvers/honeyskip/hs1.png" width="600">
 
 <img src="/assets/techniques/maneuvers/honeyskip/honeyskipingame.png" width="600">  
-* picture by OrnateRope *  
+<i> picture by OrnateRope </i>  
 
 **Visual Cues**  
 <img src="/assets/techniques/maneuvers/honeyskip/hs2.png" width="600">  
