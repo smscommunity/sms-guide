@@ -3,6 +3,8 @@ layout: default
 title: Tools
 permalink: /tools
 nav_order: 2
+has_children: true
+has_toc: false
 ---
 
 # Tools
@@ -55,8 +57,8 @@ Tools used during speedruns.
 [LiveSplit](https://livesplit.org/downloads/){: .btn }  
 Standard speedrun timer.
 
-[AutoSplit](https://github.com/Toufool/Auto-Split/releases/){: .btn }  
-Standard visual autosplitter for LiveSplit; ask in the Discord for split images and setup info. To get consistent window sizes when capturing windows in AutoSplit, use [Sizer](http://www.brianapps.net/sizer/). Video tutorial [here](https://youtu.be/Egink_DaBiE).
+[AutoSplit](/tools/autosplit/){: .btn }  
+Visual autosplitters for LiveSplit, with setup guide and SMS masks.
 
 ### Streaming Software
 [OBS](https://obsproject.com/download){: .btn }  
