@@ -49,4 +49,4 @@ The older standard visual autosplitter. *(Windows)*
 - Use "Dummy" to trigger a fake split (for example, if you don't use the Airstrip split). No hotkeys or messages are sent to LiveSplit.
 
 ## Credits
-Split images and setup by Basten. Ask questions in the [SMS Discord](https://discord.gg/smscommunity).
+Split images and setup by Basten. Ask questions in the [SMS Discord](https://discord.gg/super-mario-sunshine-speedruns-83214196182880256).
