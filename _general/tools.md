@@ -58,7 +58,7 @@ Tools used during speedruns.
 Standard speedrun timer.
 
 [AutoSplit](/tools/autosplit/){: .btn }  
-Visual autosplitters for LiveSplit, with setup guide and SMS masks.
+Visual autosplitters for LiveSplit, with setup guide and masks.
 
 ### Streaming Software
 [OBS](https://obsproject.com/download){: .btn }  
