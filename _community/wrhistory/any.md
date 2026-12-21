@@ -147,6 +147,11 @@ Times above on Reset Timing, Times below on File Select timing
 **[1:12:27](https://www.youtube.com/watch?v=YnXb9uClDPg)** by inkstar on June 12, 2026  
 **[1:12:23](https://www.youtube.com/watch?v=F7kCKXn-WRg)** by inkstar on June 13, 2026  
 **[1:12:15](https://www.youtube.com/watch?v=GmHV1Ah6DdI)** by inkstar on August 10, 2026  
+**[1:12:11](https://www.youtube.com/watch?v=JcxylB4y80E)** by inkstar on September 21, 2026  
+**[1:12:07](https://www.youtube.com/watch?v=0473oQvt9H0)** by inkstar on September 26, 2026  
+**[1:12:06](https://www.youtube.com/watch?v=kfgIKzS1qoo)** by inkstar on October 21, 2026  
+**[1:12:05](https://www.youtube.com/watch?v=7Yn_I5cn_5E)** by inkstar on November 30, 2026  
+**[1:11:59](https://www.youtube.com/watch?v=2Qk5O3aRpqs)** by inkstar on December 20, 2026  
 
 ## ACE
 *GCN/Wii*  
