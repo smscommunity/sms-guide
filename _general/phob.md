@@ -68,7 +68,7 @@ You have to finish **both parts** or nothing is saved. To only adjust notches la
 ## Trigger Calibration
 FLUDD's power comes from how far R is pressed. Set R so that it reads **~220 when it is fully held down** and the digital button has clicked.  
 
-This gives you the fastest [rocket storage](/techniques/rocketstorage/) possible on an OEM controller, and more consistent rockets on [Mecha Bowser](/shines/pinna/episode1/). If your trigger falls short, the rocket could veer off in the wrong direction.  
+This gives you the fastest [rocket storage](/techniques/rocketstorage/) possible on an OEM controller, and more consistent rockets on [Mecha Bowser](/shines/pinna/episode1/). If your trigger falls short, the rocket charges slower on rocket storages, and could veer off incorrectly on mecha bowser.  
 
 **1. Read your trigger.** With R in Mode 1 (the default), fully hold it and note the value. If it is already around 220 or higher, leave it alone and skip the next two steps.  
 
