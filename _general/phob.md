@@ -125,3 +125,6 @@ Raise it a little at a time, and practice with it before using it in runs.
 | Reset everything except stick calibration | A + B + Z + Start |
 
 *For the L trigger, use L in place of R in the trigger commands. L's mode shows on the analog stick instead of the C-stick.*  
+
+[Basten's custom PHOB software](https://github.com/GewoonBasten/phobgcc-oem-origin-reset){: .btn }  
+- Allows the usage of OEM X+Y+Start input reset feature
