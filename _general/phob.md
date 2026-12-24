@@ -101,8 +101,6 @@ Raising the Mode 7 scaling past what you need for 220 makes R reach full power e
 - **Pros:** can make [spam sprays](/techniques/spamsprays/) more consistent.
 - **Cons:** can throw off your timing, and a light touch on R can make you hover by accident.
 
-Raise it a little at a time, and practice with it before using it in runs.  
-
 ## Finishing Up
 - **Turn Safe Mode back on** with **A + X + Y + Start**, so you can't change settings mid-run.
 - **Skip pressing B every time you plug in** with **A + X + Y + Z**. The sticks point up-right for on and down-left for off. Only do this once your calibration is good. Do it before turning Safe Mode on, and again after every recalibration.
