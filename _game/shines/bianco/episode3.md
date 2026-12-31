@@ -29,8 +29,9 @@ If you struggle with the Pole Wall Kick, you can spin jump into the cliff wall, 
 {% include yt.html id="tglJP5itMAU" %}  
 *( video by **jpep** )*  
 
-#### One-Slide
-*Advanced*  
+### One-Slide
+*Advanced*
+Saves {% include delta.html a="bianco-ep3-out-2-one-slide" b="bianco-ep3-out-1-no-one-slide" %} over No One-Slide
 This strat differs from the beginner strat in how Mario passes through the doorway. Instead of a dive/rollout and jump/spray into dive, the entire sequence can be accomplished with a well-positioned and well-timed hoverslide. See timestampe 0:14 of the video below for where to begin the hoverslide.
 {% include yt.html id="5yFxfopfdI0" %}  
 *( video by **FoundYourGun** )*  
@@ -46,6 +47,7 @@ This strat differs from the beginner strat in how Mario passes through the doorw
 {% include yt.html id="U0i6C8VO50k" %}
 #### Jump Dive
 *Advanced*  
+Saves {% include delta.html a="bianco-ep3-in-2-jump-dive" b="bianco-ep3-in-1-triple-jump" %} over Triple Jump Dive
 - Jump dive as soon as mario lands and hold left. Do a short rollout to the edge of the first block
 - Jump up/right to the second block and spin jump dive to the fourth block
 - Spin jump dive up to the orange blocks and rollout to the middle block

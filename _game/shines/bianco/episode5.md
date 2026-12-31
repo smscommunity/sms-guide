@@ -24,8 +24,8 @@ Bianco 5 is made up of two parts: the Entry and the Petey Fight. You should be c
 {% include yt.html id="uW7vd-S5W_g" %}  
 *( video by **Zeldocto** )*  
 #### Rope-Y
-*Intermediate*  
-This is roughly 2 seconds faster than the Log Triple strat
+*Intermediate*
+*saves {% include delta.html a="bianco-ep5-3-rope-y" b="bianco-ep5-1-log-triplejump" %} over Log Triple Jump*
 - From the start, hold up and hoverslide
 - Aim for the middle of the log, buffer a hover as you slide off the path
 - Release hover, then spin jump with A+Y to Y-turn to the left onto the rope
@@ -37,7 +37,7 @@ This is roughly 2 seconds faster than the Log Triple strat
 *( video by **FoundYourGun** )*  
 #### Grass-Slide Triple Jump
 *Intermediate*  
-This is roughly 0.5 seconds faster than the Rope-Y strat
+*Saves {% include delta.html a="bianco-ep5-3-grass-slide-triple-jump" b="bianco-ep5-3-rope-y" %} over Rope-Y* 
 - At the start of the level, turn the camera slightly to the right, then hold up and hoverslide
 - Aim the hoverslide for the last part of the grass which is not raised above the path
 - Slide off the grass and double jump off the path and over the river

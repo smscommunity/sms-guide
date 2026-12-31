@@ -28,3 +28,5 @@ just_the_docs:
       name: Game
     community:
       name: Community
+
+strat_deltas_csv: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRWMYdeawCuN8Kk8GVxr0Yc84Eh4XPTwl3B_3wk6ALa1EbMmsZ8g1-Xa8iKAVkEoiY0DWOzSAKNNqn9/pub?gid=2094288178&single=true&output=csv"

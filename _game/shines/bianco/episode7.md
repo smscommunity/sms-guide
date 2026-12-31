@@ -17,6 +17,7 @@ Bianco 7 is a Shadow Mario (SM) Shine. You should be comfortable with hoverslide
 {% include yt.html id="ZcgyFLGlht4" %}  
 *( video by **Noki Doki** )*  
 ### Advanced - Quick Kill
+Saves {% include delta.html a="bianco-ep7-2-insta-kill" b="bianco-ep7-1-no-insta-kill" %} over No Quick Kill.
 - Hold up and hoverslide from the start
 - As you approach SM, dive hop or hold back to slow down
 - Press Digital R and A on the same frame to spam spray while performing a dive recovery. This will direct a spam spray directly at SM
