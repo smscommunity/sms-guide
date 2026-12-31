@@ -16,5 +16,6 @@ Hover
 {% include yt.html id="qOGRg7jwEbU" %}  
 
 Rocket  
+Saves {% include delta.html b="gelato-ep2-2-hover" a="gelato-ep2-1-rocket" %} over hover
 {% include yt.html id="9qgFaso0QEo" %}  
 

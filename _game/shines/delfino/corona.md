@@ -16,10 +16,12 @@ Something to note, in this IL normally people don't do what is called "Kwan dive
 
 #### Fast Corona (Hoverslides)
 *Advanced*  
+saves {% include delta.html a="plaza-corona-mountain-entry-2-1-fast-corona-hoverslides" b="plaza-corona-mountain-entry-1-1-normal-corona" %} over Normal Corona
 {% include yt.html id="F_b2Hy-bsn8" %}  
 
 #### Fast Corona (Spam Sprays)
 *Advanced, faster*  
+Saves {% include delta.html a="plaza-corona-mountain-entry-2-2-fast-corona-spam-sprays" b="plaza-corona-mountain-entry-2-1-fast-corona-hoverslides" %} over Fast Corona (Hoverslides)
 {% include yt.html id="Ly7AthbwObE" %}  
 
 #### Boatless Backup  
