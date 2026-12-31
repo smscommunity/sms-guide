@@ -48,15 +48,15 @@ The Gold Tooth is located on the right side of the Female half of the Eel - *the
     If you plan on going for a *5 Tooth Eel*, you should prioritize cleaning the side of the Eel without the Gold Tooth first, since using the Gold Tooth for Cutscene Skip is generally considered easier
 
   * **6 Tooth**: 
-    If you plan on going for a *6 Tooth Eel*, you're going to want to clean the Gold Tooth as one of the first 5 teeth, because of its unique properties that allow you to clean it without forcing the Eel to spin
+    If you plan on going for a *6 Tooth Eel*, you're going to want to clean the Gold Tooth as one of the first 5 teeth, because of its unique properties that allow you to clean it without forcing the Eel to spin. Saves {% include delta.html a="noki-ep4-full-2-6-tooth" b="noki-ep4-full-1-5-tooth" %} over 5 Tooth
  
 **Cancelling a Spin Cycle** - *once the Eel begins to spin*:
   * Let Mario fall down in the Eel's mouth until it cries out and tries to eat you (**Don't get eaten!**)
   * Hover out of the Eel's mouth before you get eaten and then Y-Turn around to set up for the next tooth  
       *I find it easier if you Y-Turn in the opposite direction of the tooth you're trying to clean*: [example](https://clips.twitch.tv/SullenSeductivePineappleDoubleRainbow)
  
-**7th Tooth**  
-When cleaning off the 7th tooth, try to leave a bottom side tooth as the last remaining tooth, this makes getting Cutscene Skip easier  
+**7th Tooth**
+When cleaning off the 7th tooth, try to leave a bottom side tooth as the last remaining tooth, this makes getting Cutscene Skip easier. Saves {% include delta.html a="noki-ep4-full-4-7-tooth" b="noki-ep4-full-2-6-tooth" %} over 6 tooth
  
 **Cutscene Skip**  
 After you clean the 7th tooth, instead of hovering outside of the Eel's mouth, try to position Mario between the Eel's lips

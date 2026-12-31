@@ -19,11 +19,13 @@ Can be done with sideflips left and right up cliff instead of diagonal spinjump.
 *( video by **FoundYourGun** )*  
 
 #### Classic Ropes  
-*Intermediate*  
+*Intermediate* 
+Saves {% include delta.html a="noki-ep6-out-2-1-classic-ropes" b="noki-ep6-out-1-cliff-entry" %} over Cliff Entry
 Harder execution, less weird quirks  
 {% include yt.html id="vye8WFMG2MY" %}  
 #### Nashi Ropes  
 *Intermediate*  
+saves {% include delta.html a="noki-ep6-out-2-2-nanashi-nashi-ropes" b="noki-ep6-out-2-1-classic-ropes" %} over Classic Ropes
 Easier execution, more weird quirks  
 {% include yt.html id="meDA7Kgs-kI" %}  
 *( video by **LotfySMS** )*  
@@ -37,16 +39,19 @@ Easier execution, more weird quirks
 
 #### Blue Cycle  
 *Beginner*  
-{% include yt.html id="_oPoBaLf3yU" %}  
+Loses {% include delta.html b="noki-ep6-in-2-cycleless" a="noki-ep6-in-1-blue-cycle" %}  to Cycleless.
+{% include yt.html id="_oPoBaLf3yU" %} 
 *( video by **FoundYourGun** )*  
 
 #### True Green Cycle (No platform skips)  
 *Intermediate*  
+Saves {% include delta.html a="noki-ep6-in-3-1-traditional-rta-green-cycle" b="noki-ep6-in-2-cycleless" %} over Cycleless
 {% include yt.html id="WPlkURzFGl4" %}  
 *( video by **spilledBeansEverywhere** )*  
 
 #### Galapagos (Green Cycle with platform skips)  
 *Advanced*  
+Saves {% include delta.html a="noki-ep6-in-3-2-green-cycle-galapagos-hybrid" b="noki-ep6-in-3-1-traditional-rta-green-cycle" %} over True Green Cycle
 {% include yt.html id="AyoaFrsVE2M" %}  
 *( video by **FoundYourGun** )*  
 

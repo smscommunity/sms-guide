@@ -24,6 +24,7 @@ The entry is the same for every skill level, with the only major difference bein
 
 {% include yt.html id="picRx1Yapv8" %}
 ### One Slide Backup
+*Loses at least {% include delta.html a="bianco-ep6-out-1-no-bridge-one-slide" b="bianco-ep6-out-2-bridge-one-slide" %}*
 - If you don’t have enough speed up the hill before the bridge, rollout as you begin losing speed.
 - Jump, (spam) spray, then dive into the water and slide through the bridge.
 - Note that the water must be on the white path before the bridge for the waterslide to work.
@@ -45,6 +46,7 @@ The entry is the same for every skill level, with the only major difference bein
 {% include yt.html id="hSI5Y4GvtzE" %}
 ### Intermediate
 #### Spin Jump Y-Turn
+Saves {% include delta.html a="bianco-ep6-in-2-1-spin-y-no-gwkd" b="bianco-ep6-in-1-1-2nd-momentum-spin-no-gwkd" %} over Second Momentum Spin
 - Follow the beginner strat until Mario ledgegrabs the first cube, aiming to ledgegrab at the seam just left of the blue square. Press L to center the camera.
 - Run forward, jump, then buffered spin jump off the edge of the cube.
 - Wait briefly, then y-turn towards the yellow wall. Mario’s angle approaching the wall should be a little less than 45 degrees.
@@ -55,6 +57,7 @@ The entry is the same for every skill level, with the only major difference bein
 *( video by **FoundYourGun** )*  
 ### Advanced
 #### Speedspin
+saves {% include delta.html a="bianco-ep6-in-5-1-speedspin-no-gwkd" b="bianco-ep6-in-1-1-2nd-momentum-spin-no-gwkd" %} over Rollout-Y
 - Follow the beginner strat until Mario ledgegrabs the first cube, aiming to ledgegrab the middle of the cube. Press L to center the camera
 - Run to the left of the cube, then turn right to run towards the front corner of the cube as it makes its first turn
 - Jump then dive into the cube and insta momentum spin all the way to the yellow platform

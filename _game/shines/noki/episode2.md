@@ -25,6 +25,7 @@ Noki 2, like noki 1, is a very movement intensive shine, however it is a fair bi
 {% include yt.html id="17ojfXwruRc" %}  
 
 ### Intermediate
+Triangle wallkicks save {% include delta.html a="noki-ep2-2-triangle-wallkicks" b="noki-ep2-1-sideflip-wallkicks" %} over sideflip wallkicks 
 - Do a hoverslide upright towards the tall platform, then dive rollout off of it.
 - Do a short hop into a dive rollout and buffer an upleft spinjump while rolling out.
 - Buffer Spinjump upleft towards the left wall, then go neutral to kill some horizontal speed to reduce bonking chance (this is only necessary for this first wallkick), wallkick off the left wall, then hold upright towards the right wall then wallkick off of that, aim upleft towards the back wall then wallkick off of that, then finally, wallkick off of the left wall and land on the platform above.
